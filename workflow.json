@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query / Document Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "doc_analysis_agent",
+      "type": "Agent",
+      "label": "Document Analysis Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Response",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "doc_analysis_agent"
+    },
+    {
+      "source": "doc_analysis_agent",
+      "target": "output_node"
+    }
+  ]
+}

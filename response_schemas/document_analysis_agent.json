@@ -1,0 +1,14 @@
+{
+  "agent_name": "Document Analysis Agent",
+  "agent_id": "699c792318ce69090cab72df",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "699c790db45a5c2df18d5621",
+  "schema": {
+    "response": "string - The main analysis response with markdown formatting and citations",
+    "citations": "array of objects with {page, section, excerpt} - Source citations from the documents",
+    "summary_type": "string - Type of analysis performed: summary, statistics, trend, comparison, qa"
+  }
+}

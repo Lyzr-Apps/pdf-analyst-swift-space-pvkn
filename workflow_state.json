@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "name": "Document Analysis Agent",
+      "agent_id": "699c792318ce69090cab72df",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "699c790db45a5c2df18d5621"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "DocuAnalyst Knowledge Base",
+      "rag_id": "699c790db45a5c2df18d5621"
+    }
+  ]
+}

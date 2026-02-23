@@ -1,0 +1,38 @@
+{
+  "agent_name": "Document Analysis Agent",
+  "agent_id": "699c792318ce69090cab72df",
+  "description": "Analyzes uploaded corporate PDF documents by performing semantic search over ingested content to summarize reports, extract key statistics, identify trends, compare sections, and answer user questions conversationally with cited references from the source material",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "citations": [
+      {
+        "page": "string",
+        "section": "string",
+        "excerpt": "string"
+      }
+    ],
+    "summary_type": "string"
+  },
+  "example_response": {
+    "response": "The main analysis response with markdown formatting and citations",
+    "citations": [
+      {
+        "page": "Page number or range",
+        "section": "Section title or identifier",
+        "excerpt": "Relevant excerpt from the source"
+      }
+    ],
+    "summary_type": "Type of analysis performed: summary, statistics, trend, comparison, qa"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
